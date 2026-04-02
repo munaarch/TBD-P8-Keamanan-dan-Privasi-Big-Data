@@ -78,6 +78,15 @@ def mobility_trend(df):
     return df["fare"].resample("10s").sum()
 
 
+# ✅ TAMBAHAN WAJIB (ini yang bikin error kamu hilang)
+def traffic_per_window(df):
+    if df.empty:
+        return pd.Series()
+
+    df = df.set_index("timestamp")
+    return df.resample("1min").size()
+
+
 # ANOMALY DETECTION
 def detect_anomaly(df):
     if df.empty:

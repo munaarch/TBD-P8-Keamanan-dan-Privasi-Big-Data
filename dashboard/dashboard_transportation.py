@@ -90,6 +90,14 @@ while True:
             st.subheader("Mobility Trend")
             st.line_chart(ta.mobility_trend(df))
 
+            st.subheader("Traffic per Minute (Real-Time)")
+            traffic = ta.traffic_per_window(df)
+
+            if traffic is not None and not traffic.empty:
+                st.line_chart(traffic)
+            else:
+                st.info("No traffic data available")
+
         except Exception as e:
             st.warning(f"Visualization error: {e}")
 
