@@ -1,5 +1,6 @@
 venv/
 __pycache__/
+*.pyc
 
 data/
 stream_data/
@@ -8,3 +9,8 @@ logs/
 *.csv
 *.parquet
 *.crc
+
+kafka_2.13-3.5.1/
+kafka_2.13-3.5.1.tgz
+
+
